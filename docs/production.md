@@ -95,12 +95,12 @@ work:
 
 ```powershell
 curl.exe -s http://127.0.0.1:3000/api/health
-docker compose exec open-higgsfield wget -qO- http://100.92.10.72:8188/system_stats
+docker compose exec open-higgsfield wget -qO- http://<comfyui-host>:8188/system_stats
 ```
 
 The second command is the important one on Windows: the container reaches the
 GX10 through Docker Desktop's NAT and the host's Tailscale routes. If it fails,
-the container has no route to `100.92.10.72` even though the host can reach it;
+the container has no route to `<comfyui-host>` even though the host can reach it;
 check `tailscale status` on the host, the Windows firewall profile for the
 Docker network, and whether the endpoint is reachable from a container at all.
 Do not change the saved ComfyUI base URL to a public address to work around a

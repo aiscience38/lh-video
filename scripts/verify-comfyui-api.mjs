@@ -9,7 +9,7 @@ import { createModuleLoader } from "./test-module-loader.mjs";
 // catalog in src/app/api/models/route.ts, so the ComfyUI capability assertion
 // exercises the sibling `/api/image-models` route. The video route is still
 // loaded and asserted below to prove ComfyUI cannot leak into it.
-const BASE = "http://100.92.10.72:8188";
+const BASE = process.env.COMFYUI_BASE_URL || "http://127.0.0.1:8188";
 const key = "synthetic-comfyui-api-key-never-persist";
 const plain = value => JSON.parse(JSON.stringify(value));
 

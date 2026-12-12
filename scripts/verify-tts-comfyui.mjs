@@ -5,7 +5,7 @@ import path from "node:path";
 import test from "node:test";
 import { createModuleLoader } from "./test-module-loader.mjs";
 
-const BASE = "http://100.92.10.72:8188";
+const BASE = process.env.COMFYUI_BASE_URL || "http://127.0.0.1:8188";
 const PROMPT_ID = "11111111-1111-4111-8111-111111111111";
 const MP3 = Uint8Array.from([0xff, 0xfb, 0x90, 0x64, 0x12, 0x34, 0x56, 0x78]);
 const plain = value => JSON.parse(JSON.stringify(value));

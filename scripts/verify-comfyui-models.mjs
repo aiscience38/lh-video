@@ -3,7 +3,7 @@ import test from "node:test";
 import { readFileSync } from "node:fs";
 import { createModuleLoader } from "./test-module-loader.mjs";
 
-const BASE = "http://100.92.10.72:8188";
+const BASE = process.env.COMFYUI_BASE_URL || "http://127.0.0.1:8188";
 const key = "synthetic-comfyui-key-never-persist";
 const promptId = "5f2a0d1c-8b3e-4c7a-9d61-2e4b8c0a7f13";
 const image = "https://fixtures.example.test/frame.png";

@@ -24,4 +24,4 @@ adapter change that moves a column must update this table in the same commit.
 - "Multi-shot" means the capability declares the canonical `shot_type` toggle or a multi-shot vendor field (`multiShot`, `multiPrompt`, `multiClip` and their provider-prefixed forms). The same adapter-support matrix enforces it, so ComfyUI templates cannot claim multi-shot without translator support.
 - "Model-dependent" features are exposed per model in the runtime catalog rather than per provider.
 - Every capability in the runtime catalog must have an entry in `ADAPTER_SUPPORT`; the matrix test fails on an unknown provider, an unclassified audio/multi-shot field, or a control the adapter silently drops.
-- Live verification for ComfyUI is done: one real still through the `qwen-t2i` template against `http://100.92.10.72:8188`, with `/queue` empty before submission — 512×512 at 16 steps in 16.4 s (2026-11-20).
+- Live verification for ComfyUI is done: one real still through the `qwen-t2i` template against `http://<comfyui-host>:8188`, with `/queue` empty before submission — 512×512 at 16 steps in 16.4 s (2026-11-20).

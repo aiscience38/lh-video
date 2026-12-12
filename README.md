@@ -123,7 +123,7 @@ it makes existing saved connections undecryptable.
 Point the app at ComfyUI (the value below is the GX10 on Tailscale):
 
 ```dotenv
-COMFYUI_BASE_URL=http://100.92.10.72:8188
+COMFYUI_BASE_URL=http://<comfyui-host>:8188
 # COMFYUI_API_KEY=            # optional; sent as a bearer token
 ```
 

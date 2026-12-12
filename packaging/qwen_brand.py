@@ -1,10 +1,11 @@
 import json
+import os
 import time
 import urllib.request
 import uuid
 from pathlib import Path
 
-BASE = "http://100.92.10.72:8188"
+BASE = os.environ.get("COMFYUI_BASE_URL", "http://127.0.0.1:8188")
 OUT = Path("C:/Users/saiya/projects/lh-video/public/og-image-qwen.png")
 
 POS = (
